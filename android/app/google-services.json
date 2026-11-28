@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "971077747821",
+    "project_id": "creation-car-care-c702b",
+    "storage_bucket": "creation-car-care-c702b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:971077747821:android:78cde99904d77b76ca6b64",
+        "android_client_info": {
+          "package_name": "com.example.creation_car_car"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTqSd_CPfB9i40XJk1RTrdLg7kem7MLLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
