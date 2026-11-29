@@ -32,7 +32,7 @@ class _ManageOffersScreenState extends State<ManageOffersScreen> {
           discountPercentage: discountPct,
           description:
               (newOffer['details'] as String?) ?? 'Special car care offer',
-          validUntil: '31 Dec 2026',
+          validUntil: '31 Jan 2027',
           isActive: (newOffer['isActive'] as bool?) ?? true,
           applicableService: 'All Services',
         ),
