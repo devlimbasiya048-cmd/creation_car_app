@@ -70,7 +70,7 @@ class _HomeContentState extends State<HomeContent> {
   ];
 
   // ---------------------------------------------------------------------------
-  // Updated Active Festival Offers
+  // Active Winter 2026-27 Offers
   // ---------------------------------------------------------------------------
   final List<Map<String, dynamic>> _festivalOffers = [
     {
@@ -79,36 +79,36 @@ class _HomeContentState extends State<HomeContent> {
       'badgeColor': const Color(0xFF10B981),
       'title': 'Winter Car Care Fest',
       'discount': 'FLAT 25% OFF',
-      'subtitle': 'Special discount on Interior Steam Spa, Waxing & Teflon Coat',
-      'validity': 'Valid: 15 Nov 2026 - 31 Dec 2026',
-      'startDate': '15 Nov 2026',
-      'endDate': '31 Dec 2026',
+      'subtitle': 'Special winter discount on Interior Steam Spa, Waxing & Teflon Coat',
+      'validity': 'Valid: 29 Nov 2026 - 31 Jan 2027',
+      'startDate': '29 Nov 2026',
+      'endDate': '31 Jan 2027',
       'isActive': true,
       'gradient': const [Color(0xFFEA580C), Color(0xFFF97316)],
     },
     {
-      'code': 'NEWYEAR30',
+      'code': 'WINTERPPF30',
       'badge': 'ACTIVE',
       'badgeColor': const Color(0xFF10B981),
-      'title': 'New Year Detailing Combo',
+      'title': 'Winter Frost & PPF Shield',
       'discount': 'UP TO 30% OFF',
-      'subtitle': 'Mega combo pack on Full Body TPU PPF & 9H Ceramic Shield',
-      'validity': 'Valid: 20 Nov 2026 - 15 Jan 2027',
-      'startDate': '20 Nov 2026',
-      'endDate': '15 Jan 2027',
+      'subtitle': 'Protect paint from winter fog, dew & UV on TPU PPF & 9H Ceramic Shield',
+      'validity': 'Valid: 29 Nov 2026 - 31 Jan 2027',
+      'startDate': '29 Nov 2026',
+      'endDate': '31 Jan 2027',
       'isActive': true,
-      'gradient': const [Color(0xFF6366F1), Color(0xFF8B5CF6)],
+      'gradient': const [Color(0xFF0284C7), Color(0xFF0EA5E9)],
     },
     {
-      'code': 'NAVRATRI20',
-      'badge': 'BONUS',
+      'code': 'WINTERGLOW15',
+      'badge': 'WINTER DEAL',
       'badgeColor': const Color(0xFF0284C7),
-      'title': 'Studio Welcome Special',
-      'discount': 'FLAT 20% OFF',
-      'subtitle': 'Flat 20% discount coupon applicable on all studio packages',
-      'validity': 'Valid: All year 2026-2027',
-      'startDate': '01 Nov 2026',
-      'endDate': '31 Dec 2027',
+      'title': 'Winter Dew Foam Wash',
+      'discount': 'FLAT 15% OFF',
+      'subtitle': 'Instant 15% winter savings on Premium Foam Wash & Gloss Detailing',
+      'validity': 'Valid: 29 Nov 2026 - 28 Feb 2027',
+      'startDate': '29 Nov 2026',
+      'endDate': '28 Feb 2027',
       'isActive': true,
       'gradient': const [Color(0xFF0D9488), Color(0xFF14B8A6)],
     },
@@ -799,12 +799,12 @@ class _HomeContentState extends State<HomeContent> {
           ),
           const SizedBox(height: 24),
 
-          // 8. Section Header: Festival Special Offers
+          // 8. Section Header: Winter Special Offers
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: const [
               Text(
-                'Festival Special Offers',
+                'Winter Special Offers',
                 style: TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.bold,
