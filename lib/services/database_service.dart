@@ -550,7 +550,24 @@ class DatabaseService {
         }
         hasWrites = true;
       }
-      if ((await _offersRef.limit(1).get()).docs.isEmpty) {
+      final offerMigrationRef = _firestore
+          .collection('app_config')
+          .doc('winter_2026_offers_reset');
+      final migrationDoc = await offerMigrationRef.get();
+      if (!migrationDoc.exists) {
+        final existingOffers = await _offersRef.get();
+        for (final doc in existingOffers.docs) {
+          batch.delete(doc.reference);
+        }
+        for (final offer in _defaultOffers) {
+          batch.set(_offersRef.doc(offer.id), offer.toMap());
+        }
+        batch.set(offerMigrationRef, {
+          'migratedAt': FieldValue.serverTimestamp(),
+          'season': 'Winter 2026',
+        });
+        hasWrites = true;
+      } else if ((await _offersRef.limit(1).get()).docs.isEmpty) {
         for (final offer in _defaultOffers) {
           batch.set(_offersRef.doc(offer.id), offer.toMap());
         }
@@ -896,47 +913,37 @@ class DatabaseService {
 
   static const List<OfferModel> _defaultOffers = [
     OfferModel(
-      id: 'winter25',
+      id: 'winter_care25',
       title: 'Winter Car Care Fest',
       couponCode: 'WINTER25',
       discountPercentage: 25.0,
       description:
-          'Special discount on Interior Steam Spa, Waxing & Teflon Coat',
-      validUntil: '31 Dec 2026',
+          'Special winter discount on Interior Steam Spa, Waxing & Teflon Coat',
+      validUntil: '31 Jan 2027',
       isActive: true,
       applicableService: 'All Services',
     ),
     OfferModel(
-      id: 'newyear30',
-      title: 'New Year Detailing Combo',
-      couponCode: 'NEWYEAR30',
+      id: 'winter_ppf30',
+      title: 'Winter Frost & PPF Shield',
+      couponCode: 'WINTERPPF30',
       discountPercentage: 30.0,
       description:
-          'Mega combo discount on Full Body TPU PPF & 9H Ceramic Shield',
-      validUntil: '15 Jan 2027',
+          'Protect paint from winter fog, dew & UV on TPU PPF & 9H Ceramic Shield',
+      validUntil: '31 Jan 2027',
       isActive: true,
-      applicableService: 'All Services',
+      applicableService: 'PPF & Ceramic',
     ),
     OfferModel(
-      id: 'navratri20',
-      title: 'Studio Welcome Special',
-      couponCode: 'NAVRATRI20',
-      discountPercentage: 20.0,
+      id: 'winter_glow15',
+      title: 'Winter Dew Foam Wash',
+      couponCode: 'WINTERGLOW15',
+      discountPercentage: 15.0,
       description:
-          'Flat 20% discount coupon applicable on all studio packages',
-      validUntil: '31 Dec 2026',
+          'Instant 15% winter savings on Premium Foam Wash & Gloss Detailing',
+      validUntil: '28 Feb 2027',
       isActive: true,
-      applicableService: 'All Services',
-    ),
-    OfferModel(
-      id: 'welcome10',
-      title: 'First Time User Delight',
-      couponCode: 'WELCOME10',
-      discountPercentage: 10.0,
-      description: 'Instant 10% discount on your very first car care booking',
-      validUntil: '31 Dec 2026',
-      isActive: true,
-      applicableService: 'First Booking',
+      applicableService: 'Exterior Wash',
     ),
   ];
 
