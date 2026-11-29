@@ -75,16 +75,16 @@ class ApiService {
 
   static const List<Map<String, String>> _fallbackTips = [
     {
-      'title': 'MONSOON UNDERBODY CARE',
-      'body': 'Inspect underbody anti-rust coating before the monsoon season to prevent chassis corrosion.',
+      'title': 'WINTER FOG & DEW PROTECTION',
+      'body': 'Apply a hydrophobic wax or ceramic top-coat during winter to prevent morning dew water spots and clear-coat dullness.',
     },
     {
       'title': 'CERAMIC COATING MAINTENANCE',
-      'body': 'Wash your ceramic-coated car using pH-neutral shampoo to maintain hydrophobic beading.',
+      'body': 'Wash your ceramic-coated car using pH-neutral shampoo to maintain hydrophobic beading and long-term gloss.',
     },
     {
-      'title': 'SUN UV PAINT PROTECTION',
-      'body': 'Park in shaded areas or apply TPU Paint Protection Film (PPF) to shield against clear-coat oxidation.',
+      'title': 'INTERIOR STEAM & LEATHER CARE',
+      'body': 'Condition cabin leather and steam-sanitize AC vents in winter to prevent dry cracking and keep air fresh.',
     },
   ];
 }
