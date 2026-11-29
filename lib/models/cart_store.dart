@@ -42,24 +42,19 @@ class CartStore extends ChangeNotifier {
 
   int get rawTotal => _items.fold(0, (sum, item) => sum + (item.price * item.quantity));
 
+  static const Map<String, double> _seasonalCouponRates = {
+    'WINTER25': 0.25,
+    'WINTERPPF30': 0.30,
+    'WINTERGLOW15': 0.15,
+  };
+
   int get discountAmount {
     if (_customDiscountPercentage != null && _customDiscountPercentage! > 0) {
       return (rawTotal * (_customDiscountPercentage! / 100.0)).round();
     }
-    if (appliedCouponCode == 'WINTER25') {
-      return (rawTotal * 0.25).round();
-    }
-    if (appliedCouponCode == 'NEWYEAR30') {
-      return (rawTotal * 0.30).round();
-    }
-    if (appliedCouponCode == 'NAVRATRI20') {
-      return (rawTotal * 0.20).round();
-    }
-    if (appliedCouponCode == 'MONSOON20') {
-      return (rawTotal * 0.20).round();
-    }
-    if (appliedCouponCode == 'WELCOME10') {
-      return (rawTotal * 0.10).round();
+    final rate = _seasonalCouponRates[appliedCouponCode];
+    if (rate != null) {
+      return (rawTotal * rate).round();
     }
     return 0;
   }
