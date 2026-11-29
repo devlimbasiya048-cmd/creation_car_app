@@ -1,17 +1,22 @@
-# creation_car_car
+# Creation Car Care
 
-A new Flutter project.
+A Flutter & Firebase Cloud Firestore mobile application for **Creation Car Care** detailing studio — supporting customer service browsing, vehicle management, slot booking, live tracking, GST invoices, and an Admin Portal with real-time CRUD.
 
-## Getting Started
+## Contributors
+- **Limbasiya Dev** (`24SOECE11069`)
+- **Patal Dipak** (`24SOECE11076`)
 
-This project is a starting point for a Flutter application.
+## Key Features
+- **Customer Portal:** Email/phone authentication, vehicle CRUD (`Car` / `Bike`), service search & price filters, wishlist, cart with promo coupons, slot booking & live 5-stage tracking, reschedule/cancel, 1–5 star ratings, GST invoice view, and live REST API car care tips.
+- **Admin Portal:** Live revenue & booking metrics dashboard, booking status updates, service & category CRUD, promo offer CRUD (`Manage Offers & Promos`), user management (block/delete), and studio hours control.
 
-A few resources to get you started if this is your first Flutter project:
+## Active Winter 2026–27 Offers
+| Coupon Code | Offer Title | Discount | Validity |
+| --- | --- | --- | --- |
+| `WINTER25` | Winter Car Care Fest | 25% OFF | 29 Nov 2026 – 31 Jan 2027 |
+| `WINTERPPF30` | Winter Frost & PPF Shield | 30% OFF | 29 Nov 2026 – 31 Jan 2027 |
+| `WINTERGLOW15` | Winter Dew Foam Wash | 15% OFF | 29 Nov 2026 – 28 Feb 2027 |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Removing or Updating Offers in Database
+- **Admin Panel:** Open *Admin Dashboard → Offers*, tap the **Delete** icon to permanently delete an offer from Cloud Firestore (`offers` collection), or toggle the switch **OFF** to hide it without deleting.
+- **Firebase Console:** Open Cloud Firestore → `offers` collection and delete individual offer documents directly.
