@@ -372,6 +372,7 @@ class InvoiceDetailsScreen extends StatelessWidget {
     );
   }
 
+  // ignore: unused_element
   Widget _buildPriceRow(String label, String value, {bool isDiscount = false}) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
