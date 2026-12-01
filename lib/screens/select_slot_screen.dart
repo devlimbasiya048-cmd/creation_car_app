@@ -35,15 +35,18 @@ class _SelectSlotScreenState extends State<SelectSlotScreen> {
   DateTime? _customDateTime;
   TimeOfDay? _customTime;
 
+  // ignore: unused_field
   static const List<String> _monthNames = [
     'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
     'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
   ];
+  // ignore: unused_field
   static const List<String> _fullMonthNames = [
     'January', 'February', 'March', 'April', 'May', 'June',
     'July', 'August', 'September', 'October', 'November', 'December'
   ];
 
+  // ignore: unused_field
   late final DateTime _baseDate = DateTime.now();
 
   // Syllabus Topic: CE935 Unit-3 (Input: Date Time - showDatePicker dialog)
